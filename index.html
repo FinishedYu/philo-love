@@ -346,7 +346,7 @@ function home(){clearInterval(tm);adv=null;setC(null);ui.dataset.sc='-';const al
  if(all)document.getElementById('fin').onclick=final;document.getElementById('fs').onclick=fs;document.getElementById('lo').onclick=()=>U?logout():gate();document.getElementById('cdb').onclick=codes}
 function scene(i){const c=C[i];setC(c);ui.dataset.sc=''+i;
  ui.innerHTML='<div class="stage"><div class="bgl">'+bgsvg(i)+'</div><div class="spw"><div class="fr">'+im(c)+'</div></div></div><div class="bar"><div class="pill">'+c.n+' <span id="hh"></span></div><button class="menu" id="mn" aria-label="목록">≡</button></div><div class="box" id="bx"></div>';
- const bi=new Image();bi.className='bgi';bi.onload=()=>{if(ui.dataset.sc===''+i){const l=ui.querySelector('.bgl');l&&l.appendChild(bi)}};bi.src='assets/bg/'+IDS[i]+'.jpg';
+ const bi=new Image();bi.className='bgi';bi.onload=()=>{if(ui.dataset.sc===''+i){const l=ui.querySelector('.bgl');l&&l.appendChild(bi)}};bi.src='assets/bg/'+IDS[i]+'.png';
  document.getElementById('mn').onclick=home;
  document.getElementById('bx').onclick=()=>{if(adv)adv()};upd(i)}
 function upd(i){document.getElementById('hh').innerHTML=hr(S.aff[i],mx(i));ui.querySelector('.stage').className='stage m'+tier(i);loadSprite(i)}
